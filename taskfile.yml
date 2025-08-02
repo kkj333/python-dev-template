@@ -1,0 +1,20 @@
+version: '3'
+
+tasks:
+
+  default:
+    cmds:
+      - task --list
+  uv-info:
+    desc: "UVの基本情報とヘルプを表示"
+    cmds:
+      - echo "=== UV基本情報 ==="
+      - uv --help
+      - echo ""
+      - echo "=== よく使うコマンド ==="
+      - echo "uv init        - 新しいプロジェクト作成"
+      - echo "uv add         - パッケージ追加"
+      - echo "uv remove      - パッケージ削除"
+      - echo "uv run         - コマンド実行"
+      - echo "uv sync        - 依存関係同期"
+      - echo "uv lock        - ロックファイル生成"
